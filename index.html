@@ -302,7 +302,8 @@ const EXCEPTION = [
  {nom:"Gâteau de Noël XXL", ref:"XXL-03", desc:"Un gâteau géant à trois étages, décoré de sucres d'orge.", photo:"gateau-xxl.jpg", taille:"35 cm"},
  {nom:"Bonhomme de neige géant", ref:"XXL-04", desc:"Le bonhomme de neige tout rond, avec son chapeau, son écharpe et ses bras en bois.", photo:"bonhomme-de-neige-classique.jpg", taille:"50 cm"},
  {nom:"Sucre d'orge géant", ref:"XXL-05", desc:"Un grand sucre d'orge rayé rouge et blanc.", photo:"sucre-orge-geant.jpg", taille:"110 cm"},
- {nom:"Étoile de cime géante", ref:"XXL-06", desc:"Une étoile de cime surmontée de son petit héros et de son drapeau.", photo:"etoile-cime-mario.jpg", taille:""}
+ {nom:"Étoile de cime géante", ref:"XXL-06", desc:"Une étoile de cime surmontée de son petit héros et de son drapeau.", photo:"etoile-cime-mario.jpg", taille:""},
+ {nom:"Figurine géante", ref:"XXL-07", desc:"Un petit personnage de 7,5 cm devenu géant : 1 m de haut, en 11 pièces assemblées et imprimées en couleurs.", photo:"figurine-geante.jpg", taille:"1 m"}
 ];
 /* ======================= */
 
@@ -324,8 +325,7 @@ document.getElementById('exc').innerHTML=EXCEPTION.map(o=>`<div class="exc"><div
 const ENCOURS=[
  {nom:"Chiffres géants lumineux", desc:"Une commande d'un ami pour un mariage : des chiffres d'un mètre de haut, creux et lumineux, pour faire briller le grand jour.", photo:"projet-chiffres.jpg"},
  {nom:"Tapis de bar mystère", desc:"Pour un ami qui fabrique son propre amaretto : un tapis de bar à l'emblème de sa maison… on n'en dit pas plus pour l'instant ! 🤫", photo:"projet-embleme.jpg"},
- {nom:"Seau à glaçons MP Spirits", desc:"Pour garder l'amaretto bien au frais : un seau à glaçons imprimé en 3D aux couleurs de MP Spirits. Santé !", photo:"projet-seau.jpg"},
- {nom:"Figurine mystère XXL", desc:"Indice n°1 : il a choisi la pilule rouge et esquive les balles au ralenti. Indice n°2 : il vient d'une célèbre famille de petits personnages allemands de 7,5 cm… ici en version géante !", photo:"projet-figurine.jpg"}
+ {nom:"Seau à glaçons MP Spirits", desc:"Pour garder l'amaretto bien au frais : un seau à glaçons imprimé en 3D aux couleurs de MP Spirits. Santé !", photo:"projet-seau.jpg"}
 ];
 document.getElementById('encours').innerHTML=ENCOURS.map(o=>`<div class="exc"><div class="photo">${ph(o)}<span class="badge">En cours</span></div><div><h3>${o.nom}</h3><p>${o.desc}</p></div></div>`).join('');
 const TOUS=[...OBJETS,...EXCEPTION];const choix=[];
