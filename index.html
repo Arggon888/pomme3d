@@ -121,6 +121,14 @@ footer{text-align:center;padding:34px 20px;color:var(--gris);font-size:14px}
 .mp ul{margin:0 0 16px 20px;color:#E4D9CB}.mp li{margin-bottom:4px}
 .mp .btn{background:#B08A57}.mp .btn:hover{background:#8f6d40}
 .mp .modere{font-size:13px;color:#b5a796;margin:14px 0 0}
+.collab{background:#fff;padding-top:0}
+.collab-card{display:grid;grid-template-columns:340px 1fr;gap:34px;align-items:center;background:#F7F2EA;border:2px solid #B08A57;border-radius:24px;padding:28px 34px}
+.collab-card img{width:100%;border-radius:18px;display:block}
+.collab-card h3{font-family:'Fredoka',sans-serif;font-size:26px;color:#2B2622;margin:8px 0 10px}
+.collab-card h3 span{color:#B08A57}
+.collab-card p{font-size:16px;margin-bottom:10px}
+.collab-card ul{margin:0 0 4px 20px}.collab-card li{margin-bottom:4px}
+@media(max-width:800px){.collab-card{grid-template-columns:1fr;text-align:center;padding:22px 18px}.collab-card ul{list-style:none;margin-left:0}}
 @media(max-width:800px){.mp{grid-template-columns:1fr;text-align:center;padding:26px 20px}.mp ul{list-style:none;margin-left:0}}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:40px;text-align:center}.hero p{margin:0 auto 26px}.hero .cta{justify-content:center}.hero-art{order:-1}.hero-art svg{max-width:200px}.hero h1{font-size:36px}nav.links{display:none}.apropos{grid-template-columns:1fr;text-align:center}.exc{flex-direction:column;text-align:center}.exc .photo{width:100%}}
 </style>
@@ -195,11 +203,25 @@ footer{text-align:center;padding:34px 20px;color:var(--gris);font-size:14px}
 <div>
 <span class="tag" style="background:#B08A57;color:#fff">Coup de cœur</span>
 <h2>On soutient <span>MP Spirits</span></h2>
-<p>Derrière notre seau à glaçons, il y a un ami et sa maison familiale d'amaretto : <strong>MP Spirits</strong>, comme Maxime &amp; Philippe, fils et père, installés à Walhain. Leur histoire a commencé avec un amaretto trop sucré commandé à la fin d'un repas, et une envie : rendre à cette liqueur d'amande toute sa finesse.</p>
+<p>Derrière notre seau à bouteille, il y a un ami et sa maison familiale d'amaretto : <strong>MP Spirits</strong>, comme Maxime &amp; Philippe, fils et père, installés à Walhain. Leur histoire a commencé avec un amaretto trop sucré commandé à la fin d'un repas, et une envie : rendre à cette liqueur d'amande toute sa finesse.</p>
 <p>Le résultat, c'est l'<strong>Amande Honorable</strong> : un amaretto belge, bio et naturel, moins sucré pour laisser parler ses arômes. Il a déjà été récompensé par une médaille d'or au Concours international de Lyon et une médaille d'argent au Concours mondial de Bruxelles en 2023.</p>
 <p>À déguster pur, en cuisine ou en cocktail. Si vous aimez les belles histoires et les bons produits locaux, passez faire un tour chez eux !</p>
 <a class="btn" href="https://www.mpspirits.be/" target="_blank" rel="noopener">Découvrir MP Spirits →</a>
 <p class="modere">L'abus d'alcool est dangereux pour la santé, à consommer avec modération. Pomme 3D ne vend pas d'alcool : ce lien mène au site de MP Spirits.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="collaboration" class="collab">
+<div class="wrap">
+<div class="collab-card">
+<img src="photos/seau-mp-spirits.jpg" alt="Seau à bouteille Amande Honorable imprimé en 3D, noir avec logo doré" loading="lazy">
+<div>
+<span class="tag" style="background:#2B2622;color:#D7B37A">En collaboration avec MP Spirits</span>
+<h3>Le seau à bouteille <span>Amande Honorable</span></h3>
+<p>Réalisé pour MP Spirits afin de présenter l'Amande Honorable bien au frais, ce seau a été entièrement imprimé en 3D dans notre atelier.</p>
+<ul><li>PETG noir à l'aspect mat, robuste et résistant à l'eau</li><li>Blason MP et logo Amande Honorable dorés, posés à la main</li><li>Environ 19 cm de diamètre et 20 cm de haut</li></ul>
 </div>
 </div>
 </div>
@@ -324,8 +346,7 @@ document.getElementById('exc').innerHTML=EXCEPTION.map(o=>`<div class="exc"><div
 
 const ENCOURS=[
  {nom:"Chiffres géants lumineux", desc:"Une commande d'un ami pour un mariage : des chiffres d'un mètre de haut, creux et lumineux, pour faire briller le grand jour.", photo:"projet-chiffres.jpg"},
- {nom:"Tapis de bar mystère", desc:"Pour un ami qui fabrique son propre amaretto : un tapis de bar à l'emblème de sa maison… on n'en dit pas plus pour l'instant ! 🤫", photo:"projet-embleme.jpg"},
- {nom:"Seau à glaçons MP Spirits", desc:"Pour garder l'amaretto bien au frais : un seau à glaçons imprimé en 3D aux couleurs de MP Spirits. Santé !", photo:"projet-seau.jpg"}
+ {nom:"Tapis de bar mystère", desc:"Pour un ami qui fabrique son propre amaretto : un tapis de bar à l'emblème de sa maison… on n'en dit pas plus pour l'instant ! 🤫", photo:"projet-embleme.jpg"}
 ];
 document.getElementById('encours').innerHTML=ENCOURS.map(o=>`<div class="exc"><div class="photo">${ph(o)}<span class="badge">En cours</span></div><div><h3>${o.nom}</h3><p>${o.desc}</p></div></div>`).join('');
 const TOUS=[...OBJETS,...EXCEPTION];const choix=[];
