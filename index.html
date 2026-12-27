@@ -316,8 +316,7 @@ const OBJETS = [
  {nom:"Plante sous-verres", cat:"maison", ref:"M-01", desc:"Une plante monstera dont les feuilles deviennent des sous-verres.", photo:"plante-sous-verres.jpg", badge:"Coup de cœur"},
  {nom:"Organisateur de bureau", cat:"maison", ref:"M-02", desc:"Un set de rangement pour le bureau, en vert sauge.", photo:"organisateur-bureau.jpg"},
  {nom:"Support de téléphone", cat:"maison", ref:"M-03", desc:"Un support de téléphone réglable en inclinaison.", photo:"support-telephone.jpg"},
- {nom:"Maïs anti-stress", cat:"maison", ref:"M-04", desc:"Un épi de maïs aux grains articulés : addictif !", photo:"mais-anti-stress.jpg"},
- {nom:"Planche anti-stress", cat:"maison", ref:"M-05", desc:"Boutons, molettes et interrupteurs à manipuler sans fin.", photo:"planche-anti-stress.jpg"}
+ {nom:"Maïs anti-stress", cat:"maison", ref:"M-04", desc:"Un épi de maïs aux grains articulés : addictif !", photo:"mais-anti-stress.jpg"}
 ];
 const EXCEPTION = [
  {nom:"Fusée lunaire", ref:"XXL-01", desc:"Notre plus grande pièce à ce jour, réalisée pour notre famille.", photo:"fusee-tintin.jpg", taille:"1,80 m"},
@@ -336,8 +335,8 @@ const ph = o => o.photo ? `<img src="photos/${o.photo}" alt="${o.nom}" loading="
 document.getElementById('annee').textContent=new Date().getFullYear();
 
 function carte(o){return `<div class="carte"><div class="photo">${ph(o)}${o.badge?`<span class="badge">${o.badge}</span>`:''}</div><div class="info"><span class="ref" title="Ajouter à ma demande">Réf. ${o.ref}</span><h3>${o.nom}</h3><p>${o.desc}</p></div></div>`}
-const CATS={tout:"Tout",noel:"Noël",maison:"Maison & pratique"};
-let actif="tout";
+const CATS={maison:"Maison & pratique",noel:"Noël",tout:"Tout"};
+let actif="maison";
 function rendre(){
  const presentes=new Set(OBJETS.map(o=>o.cat));document.getElementById('filtres').innerHTML=presentes.size<2?'':Object.entries(CATS).filter(([k])=>k==='tout'||presentes.has(k)).map(([k,v])=>`<button class="${k===actif?'on':''}" data-k="${k}">${v}</button>`).join('');
  document.getElementById('grille').innerHTML=OBJETS.filter(o=>actif==='tout'||o.cat===actif).map(carte).join('');
